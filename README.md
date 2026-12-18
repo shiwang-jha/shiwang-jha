@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./krishna-still.webp">
-  <img alt="Shri Krishna plays the flute under a moonlit sky in Vrindavan" src="./krishna-loop.webp" width="900">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./krishna-github-still.webp">
+  <img alt="Shri Krishna and Radha in an animated courtyard" src="./krishna-github-loop.gif" width="900">
 </picture>
 
 ## Shiwang Kumar Jha
